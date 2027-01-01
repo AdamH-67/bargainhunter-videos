@@ -1,0 +1,17 @@
+hook|This hit song was filmed on a phone, behind a building.|0.3
+hook2|By a man whose actual job, was loading weapons onto planes.|0.6
+navy|Zach Bryan joins the Navy at seventeen. Because that's what his whole family does.|0.4
+jam|All day, he gets shouted at. So at night, he and his friends drink beer, and sing.|0.45
+pot|He plays his first gig, in a sandwich shop. For nine hours. He gets sixty dollars.|0.7
+math|That's less than seven dollars an hour.|0.55
+air|So he makes an album with his Navy friends, in a rented house. He sings it, squashed between mattresses.|0.45
+mum|He names it after his mum, who'd passed away.|0.65
+phone|Then one day, he goes out behind the barracks. No studio. No lights. Just a guitar, a phone, and a lot of wind.|0.5
+sing|He sings a song called, Heading South.|0.6
+viral|And it goes everywhere. Millions of people watch it.|0.5
+but|But he's still in the Navy. So, he goes back to work.|0.7
+opry|He plays the Grand Ole Opry, the most famous stage in country music. And he's still in the Navy.|0.5
+boss|Then his boss takes him to one side. He says, dude. You have to do this.|0.6
+out|So the Navy lets him go. And he goes on tour.|0.45
+big|A few years later, he plays to a hundred and twelve thousand people. In one night.|0.6
+last|And we're just guessing. But we think he got more than sixty dollars.|2.6
