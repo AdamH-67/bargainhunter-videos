@@ -1,0 +1,38 @@
+hook|This song came to him in a dream.|0.15
+steal|So he thought he'd stolen it.|0.55
+wake|Paul McCartney wakes up in an attic in London, with a tune in his head.|0.2
+run|He runs to the piano, before he forgets it.|0.45
+whole|And it's all there. The whole tune.|0.35
+nobody|But nobody just dreams a song.|0.45
+month|So for a month, he plays it to everyone in the music business.|0.25
+heard|Have you heard this before?|0.2
+no1|No.|0.2
+heard2|Have you?|0.15
+no2|No.|0.45
+police|It's like handing in a lost wallet.|0.2
+claim|If nobody claims it, he gets to keep it.|0.5
+none|Nobody claims it.|0.6
+words|But he has no words. So he sings the first thing that fits.|0.4
+eggs|Scrambled eggs.|0.7
+break|So for months, this beautiful, sad song, is about breakfast.|0.45
+film|He plays it on a film set. Over and over.|0.25
+snap|Until the director snaps. Finish it, or the piano goes.|0.45
+george|Even his own band is sick of it. George says, you'd think he was Beethoven.|0.55
+portugal|Then he goes on holiday to Portugal. No piano.|0.3
+come|And finally, the words come.|0.4
+word|It only takes one.|0.45
+yest|Yesterday.|0.9
+borrow|He borrows a guitar, and he finishes it.|0.35
+studio|In the studio, none of the other Beatles play on it.|0.25
+quartet|It's just Paul, a guitar, and four people with strings.|0.45
+one|It goes to number one in America. There are over two thousand covers of it.|0.55
+mum|And people start asking him. Is this song about your mum?|0.45
+lost|Because he lost her, when he was fourteen.|0.5
+saysno|He always says no.|0.7
+sixty|Then, almost sixty years later, he thinks of something.|0.45
+posh|One day, when he was a kid, he made fun of how she said a word.|0.35
+emb|And she looked embarrassed.|0.55
+wish|And then she was gone. And he couldn't take it back.|0.7
+line|And there's a line in that song, about saying something wrong.|0.8
+asked|He asked everyone if that song belonged to somebody.|0.55
+maybe|Maybe it did.|3.2
