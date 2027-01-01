@@ -1,0 +1,28 @@
+hook|This song only exists because he lost an argument.|0.3
+big|And it's the biggest hit of his life.|0.55
+album|It's nineteen eighty-four. Bruce Springsteen thinks his new album is done.|0.3
+seventy|He's written seventy songs. Seventy.|0.5
+mgr|His manager listens to it, and says,|0.15
+one|It needs one more.|0.7
+snap|Bruce loses it.|0.25
+quote|I've written seventy songs. You want another one? You write it.|0.6
+hotel|Then he storms back to his hotel room.|0.35
+tired|He's tired. He's fed up. And he still has to write a hit.|0.5
+about|So he writes about that.|0.45
+man|A man, stuck in a room, sick of himself, trying to write something.|0.5
+morning|And by morning, it's finished. One night.|0.5
+party|Then the band makes it sound like a party.|0.4
+sad|So nobody notices how sad it is.|0.55
+mix|They mix it fifty-eight times.|0.25
+mix2|Fifty-eight.|0.55
+video|Then they film the video. And he pulls a fan on stage to dance.|0.4
+fan|Except, she's not a fan. She's an actress.|0.35
+told|He only finds out afterwards.|0.45
+friends|Ten years later, the whole world knows her. She's Monica, from Friends.|0.55
+two|The song goes to number two.|0.3
+stuck|It's stuck there for four weeks. Behind Duran Duran. And then Prince.|0.5
+grammy|But it wins him his very first Grammy.|0.5
+world|And now the whole world is dancing, to a song about a man who can't write a song.|0.6
+right|So, his manager was right.|0.5
+need|He didn't need seventy songs.|0.7
+last|He needed seventy-one.|3.0
