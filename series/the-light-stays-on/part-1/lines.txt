@@ -1,6 +1,6 @@
 ring|N|At twelve minutes past three in the morning, Jack's phone rings.|0.35|1.03
 nur1|P|Is this Jack? You're down as Mia's emergency contact.|0.45|1.0
-days|N|He hasn't heard from Mia, in forty one days.|0.9|.98
+days|N|He hasn't heard from Mia in forty one days.|0.9|.98
 chip|N|Two years earlier, she stole a chip off his plate.|0.3|1.08
 wed|N|So he married her.|0.5|1.05
 dark|N|She was scared of the dark. So he made her a promise.|0.3|1.03
@@ -12,7 +12,7 @@ tired|M|I'm fine. I'm just tired.|0.5|.95
 gone|N|Then money went missing. Then, her wedding ring.|0.45|1.02
 pawn|N|He found it in a pawn shop. He bought it back, and never said a word.|0.5|1.03
 tried|N|He tried everything. He drove her to meetings. He sat outside, in the rain.|0.35|1.05
-nine|N|She'd make it to day nine. Then, back to day one.|0.5|1.03
+nine|N|She'd make it to day nine. Then back to day one.|0.5|1.03
 table|N|And every time, she got a little further away.|0.6|1.0
 help|J|Just tell me how to fix this.|0.5|.93
 cant|M|You can't.|0.9|.88
@@ -24,4 +24,4 @@ bloods|K|Before you go in. We tested her blood. Twice.|0.4|1.0
 bad|J|How bad is it?|0.5|.93
 clean|K|It's clean. She's been clean for weeks.|0.6|.97
 why|J|Then what happened to her?|0.6|.93
-house|K|We don't know yet. But they found her, outside your house.|3.0|.95
+house|K|We don't know yet. But they found her... outside your house.|3.0|.95

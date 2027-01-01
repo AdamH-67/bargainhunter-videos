@@ -1,0 +1,23 @@
+hook|N|They found Mia outside Jack's house. And this was in her hand.|0.4|1.03
+open|N|It's a letter. From the night she left.|0.35|1.0
+letr|M|I didn't leave you, Jack. I left the thing that was hurting you.|0.7|.95
+walk|N|That night, she walked four miles in the rain. To a clinic.|0.4|1.03
+door|M|Please. I can't do day one again.|0.6|.92
+why|N|She didn't tell him. She'd promised him too many times. This time, she wanted to show him.|0.45|1.05
+three|N|Day three was the worst.|0.9|1.0
+nine|N|Then came day nine. The day she always broke.|0.9|1.0
+ten|N|And then... day ten.|0.6|.95
+lets|N|Every night, she wrote him a letter. She never sent a single one.|0.4|1.03
+small|N|And by day forty, the shadow was this big.|0.9|1.03
+home|N|So on day forty one, she walked home, to give him the letters herself.|0.4|1.03
+ifon|M|If the light's on, I'll knock.|0.7|.93
+dark|N|But that was the night he turned it off.|1.1|.97
+turn|N|She stood there for a minute. Then she turned around.|0.5|1.0
+car|N|She never saw the car.|1.3|.95
+blame|J|I turned it off. I turned it off.|0.7|.92
+wake|N|Just after sunrise, she opens her eyes.|0.5|1.0
+ison|M|Is the light on?|0.6|.88
+yes|J|It's on. It's staying on.|0.7|.9
+surg|K|Her leg is badly broken. She needs surgery today.|0.35|1.0
+pain|K|And she'll need strong painkillers. The same kind that started all this.|0.7|.98
+grow|N|And in the corner of the room, something started to grow.|3.2|.97
