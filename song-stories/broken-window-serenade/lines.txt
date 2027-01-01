@@ -1,0 +1,25 @@
+hook|This song took fifteen years to become a hit.|0.25
+chick|By a band named after a chicken.|0.6
+two|Two friends in Texas learn guitar, from one of their dads.|0.35
+bass|They need a bass player. So the singer asks his cousin.|0.4
+cant|His cousin can't play bass.|0.6
+inn|He's in the band.|0.5
+name|The cousin picks the name too. Whiskey Myers.|0.4
+guy|Which sounds like a guy. It's not a guy.|0.35
+roost|It's a rooster.|0.8
+sad|Then the singer, Cody Cannon, writes a sad one.|0.45
+love|A man loves a woman. But she's fighting addiction. And he can't save her.|0.6
+flow|By the end of the song, all he can bring her is flowers.|0.8
+title|It's called Broken Window Serenade.|0.5
+out|It comes out in twenty eleven. It's not even a single.|0.35
+none|And the charts do, nothing.|0.6
+van|So they just keep driving. And they keep playing it. For years.|0.45
+yell|In twenty eighteen, it's on Yellowstone, for one scene.|0.35
+still|Still not on the charts.|0.55
+tok|Then, in twenty twenty-five, people on TikTok find it.|0.35
+more|First a few. Then a few more.|0.4
+mill|Then, over a million videos.|0.55
+top|It hits the top ten on Spotify in America. Fifteen years late.|0.4
+stars|Right next to the biggest stars in the world, is a band named after a chicken.|0.6
+same|And it's the same song. Nobody changed a thing.|0.6
+last|Some roosters, just wake up late.|3.3
