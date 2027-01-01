@@ -2,7 +2,7 @@
 
 Source for `song-story-yesterday.mp4`. Edit `lines.txt` (id | spoken line | pause after) and the shots in `story.js`.
 
-1. `python vo.py say` makes the narration (Kokoro v1.0 through sherpa-onnx, preset voice "jessica"; the model path is at the top of `vo.py`).
+1. `python vo.py say` makes the narration (Kokoro v1.0 through sherpa-onnx, preset voice "af_heart"; the model path is at the top of `vo.py`).
 2. `python vo.py align` times each word for the captions (faster-whisper).
 3. `npm i`, then `node render.js sheet` makes a preview image of every shot.
 4. `python mix.py` makes the music, effects and final sound.

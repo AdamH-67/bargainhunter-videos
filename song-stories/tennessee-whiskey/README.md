@@ -1,6 +1,6 @@
 # How "Tennessee Whiskey" was made
 
-Source for `song-story-tennessee-whiskey.mp4`. The voice is a synthetic preset (Kokoro "jessica"), not a real person. All music and sound effects are original; the song itself is not used.
+Source for `song-story-tennessee-whiskey.mp4`. The voice is a synthetic preset (Kokoro "af_heart"), not a real person. All music and sound effects are original; the song itself is not used.
 
 Fact sources:
 - https://www.rollingstone.com/music/music-features/tennessee-whiskey-versions-chris-stapleton-t-pain-carin-leon-1234957050/
