@@ -1,0 +1,17 @@
+hook|One of the biggest country songs ever, was only played as a warm up.|0.3
+hook2|And it was already over thirty years old.|0.6
+bar|It's four in the morning, in Nashville. A songwriter called Dean Dillon, has been drinking all night.|0.4
+met|He gets talking to a singer called Linda Hargrove. He tells her he's got an idea.|0.4
+write|They go back to her house, and write Tennessee Whiskey. In about an hour.|0.5
+strait|He plays it to George Strait. George Strait says, no.|0.7
+coe|So David Allan Coe records it. It gets to number seventy seven.|0.45
+jones|Then George Jones records it. Number two.|0.5
+sleep|And then, everyone sort of forgets about it. For thirty years.|0.6
+chris|Meanwhile, Chris Stapleton is in Nashville, writing songs for other people. He's written about a thousand.|0.45
+sound|One day, his band are waiting around before a show. They start playing a slow groove. And Chris just starts singing Tennessee Whiskey, over the top.|0.5
+warm|So when they're making his album, they play it to warm up. They're just messing about.|0.45
+red|But someone in the studio, hits record.|0.8
+hear|And that's the version you hear.|0.5
+cma|Then he sings it on live TV, with Justin Timberlake. And wins three awards, in one night.|0.5
+big|It's now the first country song ever, to go double diamond. That's twenty million.|0.6
+last|And don't worry about George Strait. He's had sixty number ones.|2.6
