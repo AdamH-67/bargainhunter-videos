@@ -1,0 +1,20 @@
+hook|You've probably heard this song at a wedding.|0.3
+hook2|But the man who wrote it, once tried to dump her.|0.6
+meet|John Legend is making a music video. He needs someone to play his girlfriend.|0.35
+cast|So the director finds him a model, called Chrissy.|0.4
+real|She plays his girlfriend. Then she becomes, his actual girlfriend.|0.5
+tour|But then, he goes on tour. He's tired. His throat hurts. He's moaning about everything.|0.45
+dump|So he tries to break up with her.|0.6
+no|She says, no.|0.8
+back|And that's it. Half an hour later, they're back together.|0.55
+mail|A few years later, an old friend emails him. You should write Chrissy a song.|0.45
+idea|He's only got three words. All of me.|0.45
+seat|So he goes to see a songwriter called Toby. They both play piano, so they keep swapping seats.|0.4
+done|A few hours later, it's done.|0.5
+cry|He sings it to Chrissy. And she cries.|0.45
+wed|She says, that's our wedding song.|0.5
+ital|So they get married, in Italy. And the video, is made by the same director who introduced them.|0.5
+happy|Then the song gets stuck at number two. For six weeks. Behind a song called, Happy.|0.6
+one|And then finally, number one.|0.4
+big|Over two billion views on YouTube.|0.7
+last|And none of it happens, if she just says, okay.|3.0
