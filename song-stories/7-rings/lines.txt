@@ -1,0 +1,23 @@
+hook|Ariana Grande wrote a song about being rich.|0.25
+hook2|Then ninety percent of the songwriting money, went to someone else.|0.6
+day|She's having a really rough day in New York.|0.35
+fr|So her friends take her to Tiffany's.|0.35
+ch|They drink some champagne. Then some more champagne.|0.45
+buy|And she buys everyone matching diamond rings.|0.5
+walk|On the way back to the studio, one of them says, this has to be a song.|0.35
+aft|So they write it. That afternoon.|0.5
+list|It's basically a list of her favourite things.|0.35
+snd|So she asks her producers, can it sound kind of like The Sound of Music?|0.55
+gulp|They look at each other. They gulp.|0.3
+keys|And they just start pressing keys.|0.5
+yep|She says, yep. That.|0.6
+prob|There's just one problem. The Sound of Music belongs to somebody.|0.45
+ask|So they ask for permission. And the owners say, sure.|0.4
+pct|For ninety percent.|0.5
+nine|Not nine. Ninety.|0.5
+ok|And her label says, okay.|0.5
+big|It goes straight to number one. And stays there for eight weeks.|0.4
+cred|And most of the songwriting money, goes to a song from nineteen fifty-nine. About kittens.|0.7
+tat|To celebrate, she gets seven rings tattooed on her hand. In Japanese.|0.6
+ex|Except, it doesn't say seven rings.|0.6
+last|It says, small charcoal grill.|3.2
