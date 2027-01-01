@@ -1,0 +1,20 @@
+hook|Finn Askew never answers calls from unknown numbers.|0.3
+hook2|Except once. And it was Justin Bieber.|0.6
+mic|He starts out at sixteen, in a small town in England. With a twenty pound microphone, and a beat he found on YouTube.|0.4
+roses|He makes a song called Roses. And he doesn't think much of it.|0.4
+thai|So obviously, it becomes the most streamed song in Thailand. For three months.|0.5
+home|He's famous in a country he's never been to. And at home, nobody knows who he is.|0.5
+label|He signs to a big label. Then he leaves, and goes it alone.|0.5
+synth|Then he sees a synthesizer he really wants. But it's too expensive. So the company just sends him one.|0.45
+wake|Nine in the morning, he wakes up in his girlfriend's bedroom. He rolls over, and presses four chords.|0.9
+same|And those are the chords you hear in the song.|0.5
+cover|He also covers a Justin Bieber song. And Bieber shares it.|0.45
+bike|So now he's in Los Angeles, flying along on a rental bike. And his phone rings.|0.9
+ans|It's an unknown number. And for some reason, he answers.|0.5
+link|It's Justin Bieber. He wants to hang out.|0.4
+day|So they spend the day talking about clothes.|0.45
+show|Finn's got a show coming up, for two hundred and fifty people. He's told Justin about it. He doesn't expect him to come.|0.5
+sing|He starts singing the new song. And the curtain moves.|0.8
+out|And out walks Justin Bieber. To sing backup.|0.5
+big|Now it's getting a million streams a day.|0.6
+last|So next time your phone rings, and you don't know the number. It's probably a scam. But still.|2.6
