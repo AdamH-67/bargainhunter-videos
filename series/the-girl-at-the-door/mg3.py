@@ -1,5 +1,5 @@
-rainy(0,C('ligh',1),.055);rainy(C('ligh',1),C('no'),.03,1);rainy(C('no'),C('told',1),.05);rainy(C('keys'),C('supp'),.05);rainy(C('supp'),C('coin'),.03,1);rainy(C('coin'),C('coin',1),.03)
-m_=C('hook',1)/2;riser(.05,m_,.14);scr_=T(.9);add(fx,m_-.75,fade(np.sin(2*np.pi*np.cumsum(2100-500*scr_/.9+60*np.sin(50*scr_))/SR)*.6+nz(.9,1500,6000)[:len(scr_)]*.3,.05,.2),.05);hit(m_,1.3);engine(m_,W('keys',-1)+.15,.06,46,46);heart(m_,C('no'),.66,.55);drone(m_,C('no'),(33,39,45),.055,.4)
+rainy(0,C('ligh'),.026);rainy(C('ligh'),C('ligh',1),.05);rainy(C('ligh',1),C('no'),.03,1);rainy(C('no'),C('told',1),.05);rainy(C('keys'),C('supp'),.05);rainy(C('supp'),C('coin'),.03,1);rainy(C('coin'),C('coin',1),.03)
+m_=C('hook',1)/2;riser(.05,m_,.055);scr_=T(.9);add(fx,m_-.75,fade(.4*np.sin(2*np.pi*np.cumsum(2100-500*scr_/.9+60*np.sin(50*scr_))/SR)*.6+nz(.9,1500,6000)[:len(scr_)]*.12,.05,.2),.045);hit(m_,.7);engine(m_,C('ligh'),.03,46,46);engine(C('ligh'),W('keys',-1)+.15,.055,46,46);heart(m_,C('no'),.66,.4);drone(m_,C('no'),(33,39,45),.035,.4)
 hit(C('no')+.05,.9);play(C('told'),C('keys')-.05,64,soft(0));beep(C('told',1),C('keys'),1.0,.03);add(fx,W('keys',-1)+.1,thud(),.8);add(fx,W('keys',-1)+.15,fade(nz(.8,100,700),.02,.6),.06)
 play(C('supp'),C('coin')-.05,60,sadp);play(C('coin'),C('mum')-.1,66,soft(1));lite(C('coin')+.4,.14,.35);add(fx,C('coin',1)+1.0,bell(96,1.2),.12);lite(C('lend',1)+.1,.1,.4)
 creak(C('mum')-.25,.5,.04);play(C('mum'),C('walk')-.05,68,soft(1));steps(C('hug'),C('hug')+.7,.13,.25);[add(mus,C('hug')+.7,strg(x_,C('walk')-C('hug')-.7),.03) for x_ in(60,64,67,72)]
