@@ -1,0 +1,12 @@
+import {c,present,flash,at,cl,lerp,W,H} from './world.js';import {reset,st,title,txt2} from './kit.js';
+const N=new URLSearchParams(location.search).get('p')||'1';await document.fonts.load('40px Pop');await document.fonts.load('40px Hand');
+const J=await (await fetch(`vo${N}.json`)).json();st.J=J;st.line=Object.fromEntries(J.lines.map(l=>[l.id,l]));
+const {S}=await import(`./s${N}.js`);
+const TL=S.map(([id,f,d],i)=>{const l=st.line[id];if(!l)throw Error('no line '+id);return{id,s:i?l.t+l.d*f-(f?0:.08):0,d}});TL.forEach((x,i)=>x.e=i<TL.length-1?TL[i+1].s:J.dur);
+const caps=[];J.lines.forEach((l,li)=>{let cur=[];const fl=(end)=>{if(cur.length)caps.push({w:l.who,x:cur.map(w=>w[0]).join(' ').replace(/[.,]/g,''),s:cur[0][1],e:end});cur=[]};l.w.forEach((w,i)=>{cur.push(w);const nx=l.w[i+1],n=cur.map(q=>q[0]).join(' ').length;if(!nx)fl(Math.min(l.t+l.d+.35,(J.lines[li+1]||{t:1e9}).t-.05));else if(/[.,?]$/.test(w[0])||cur.length>=3||n+nx[0].length>15){if(!(cur.length<3&&/^(a|the|in|of|to|his|it)$/i.test(w[0])))fl(nx[1])}})});
+for(let i=caps.length-1;i>0;i--){const a=caps[i-1],b=caps[i];if(/^(it|of it|one|a word|him)$/i.test(b.x)&&b.s-a.s<1.1&&(a.x+b.x).length<17&&b.s-a.e<.05){a.x+=' '+b.x;a.e=b.e;caps.splice(i,1)}}window.TL=TL.map(({id,s,e})=>({id,s,e}));window.dur=J.dur;
+const CC={J:'#8fd0ff',Q:'#8fd0ff',M:'#d8b0ff',K:'#ff9fb4',P:'#ff9fb4',G:'#ffd75e',T:'#9dffc4'};
+function cap(T0){const k=caps.find(k=>T0>=k.s-.04&&T0<k.e-.04);if(!k)return;const a=at(T0,k.s-.04,.1),b=1+.12*Math.sin(a*Math.PI)*(1-a);c.save();c.translate(540,1345);c.scale((.86+.14*a)*b,(.86+.14*a)*b);c.globalAlpha=Math.min(1,a*2);let z=70;c.font=`${z}px Pop`;const w=c.measureText(k.x).width;if(w>900){z*=900/w;c.font=`${z}px Pop`}c.textAlign='center';c.textBaseline='middle';c.lineJoin='round';c.lineWidth=17;c.strokeStyle='#0c0810';c.strokeText(k.x,0,0);c.fillStyle=CC[k.w]||'#fff';c.fillText(k.x,0,0);c.restore()}
+const ev=T=>{const e=J.env||[],x=T*12-.5,i=Math.floor(x);return lerp(e[i]||0,e[i+1]||0,x-i)};
+window.draw=(T0,q=.93)=>{let i=TL.findIndex(x=>T0<x.e);if(i<0)i=TL.length-1;const x=TL[i];globalThis.VOX=ev(T0);globalThis.VS=(ev(T0-.1)+ev(T0)+ev(T0+.1)+ev(T0-.2))/4;st.T=T0;reset();st.id=x.id;st.s=x.s;x.d(T0-x.s,x.e-x.s);present({bloom:st.bl??.34,grade:st.G.col,ga:st.G.a,t:T0});if(st.over)st.over(T0-x.s,x.e-x.s);cap(T0);const f=T0-(J.dur-.3);if(f>0)flash(f/.28,'8,5,12');return document.getElementById('o').toDataURL('image/jpeg',q)};
+window.ready=1;

@@ -1,0 +1,26 @@
+hook|N|Two kids. One locked house. And Mum was already packing the car.|0.4|1
+driv|N|Dad drove like the wind. The police were ten minutes behind.|0.4|1
+wait|J|You wait for me, Ellie. Promise me.|0.5|1
+clim|N|She was already climbing.|0.5|1
+came|M|You came back.|0.3|1
+brou|G|I brought Dad.|0.6|1
+crea|N|And then, the stairs creaked.|0.9|1
+thre|K|All three of you. That's better. Now, nobody is ever leaving again.|0.6|1
+clik|N|Click. Locked. From the outside.|0.7|1
+so|N|So Ellie did the only thing she had left. She broke the rules.|0.5|1
+r1|N|Rule one. She opened the curtains.|0.7|1
+r2|N|Rule two. She answered the phone.|0.4|1
+whic|Q|Ellie? Which room? Which room are you in?|0.5|1
+r3|N|And rule three. Never, ever, ask about Dad.|0.5|1
+tedd|N|So Teddy did.|0.6|1
+wher|T|Where's my dad?|0.8|1
+door|N|And the door came off its hinges.|0.6|1
+here|J|I'm here. I'm right here.|0.8|1
+keys|N|Mum ran for the car. But she couldn't find the keys.|0.5|1
+mann|N|Because somebody had no manners.|0.9|1
+beds|N|Now there are three little beds in a lighthouse. And all of them are slept in.|0.4|1
+open|N|They opened fifteen birthday presents, in one morning.|0.4|1
+new|N|And on the fridge, there are three new rules.|0.4|1
+rule|J|Open the curtains. Answer the phone. And ask me anything.|0.5|1
+talk|N|Teddy hasn't stopped talking since.|0.4|1
+keep|T|Dad? Can we keep the fox?|4.6|1

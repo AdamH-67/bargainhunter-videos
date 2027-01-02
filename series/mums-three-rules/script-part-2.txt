@@ -1,0 +1,20 @@
+hook|N|Ellie is eleven. She's never been outside alone. And her mum just found her empty bed.|0.4|1
+woods|N|She ran through the woods, until the house disappeared.|0.3|1
+foll|N|It was dark. It was cold. And something was following her.|0.9|1
+fox|N|It was a fox. He had one ear, and no manners.|0.4|1
+sand|N|He ate her only sandwich. So now, they were friends.|0.4|1
+can|G|Okay, you can come. But you're not allowed to eat the map.|0.7|1
+map|N|He ate the map.|0.6|1
+trak|N|So they followed the train tracks. All night long.|0.4|1
+sun|N|And when the sun came up, Ellie saw the sea.|0.5|1
+real|G|It's real. It's actually real.|0.6|1
+car|N|But behind her, there was a car. Driving very, very slowly.|0.4|1
+swee|K|Ellie? Sweetheart? You're not in trouble.|0.5|1
+hid|N|She hid inside the old train station, and held her breath.|0.5|1
+past|N|The car rolled past. And then, she saw the wall.|0.5|1
+post|N|There was a poster. And her own face was on it.|0.6|1
+miss|N|Missing. Three children. Rose, Ellie, and Teddy.|0.5|1
+last|N|Then she read the last line.|0.5|1
+by|N|Taken, five years ago, by their mother.|1.0|1
+mons|N|They were never hiding from the monster. They were living with her.|0.9|1
+ther|K|There you are.|4.0|1

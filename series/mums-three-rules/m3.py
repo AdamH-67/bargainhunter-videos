@@ -1,0 +1,15 @@
+box(.1,C('hook',1),.34,.1,1);drone(C('hook',1),C('bite'),(33,39,46),.055,.35);hit(W('hook',-3),.7);wind(C('hook',1),C('bite'),.02);box(C('home')+.1,C('no')-.1,.46,.06)
+heart(C('no'),C('bite'),.8,.45);hit(W('smil',1)+.05,.9);riser(C('bite')+.2,W('bite',9)-.05,.1);play(C('bite'),W('bite',9)-.1,116,sneak)
+yip(W('bite',9)-.3,.14);munch(W('bite',9),1,.35);add(fx,W('bite',9),pop(180),.5);add(fx,W('bite',9)+.02,scratch(),.1);add(fx,W('bite',9)+.05,whoosh(.4),.2)
+play(C('run'),C('knok')-.2,132,drive);step(C('run'),C('step',1),.185,.28);surf(C('run')-.2,C('elli'),.045);gull(C('run')+.6)
+for k in range(16):add(fx,C('step')+.1+k*(W('step',5)-C('step'))/16,pop(330+k*35),.1)
+drone(C('knok'),C('elli'),(33,40,45),.05);w=E('knok')+.0
+for k in range(3):knock(w+.08+k*.3,1.2)
+creak(C('open')+.1,1.4,.06,130);heart(C('knok'),C('elli'),.9,.4);riser(C('open')+.6,C('elli')-.2,.08);hit(C('open',1)+.05,.9)
+add(mus,C('elli')+.1,piano(60,4),.16);add(mus,C('elli')+.15,piano(64,4),.12);play(C('odd'),C('trut')-.1,70,soft(1));add(fx,S('odd')+.9,pop(420),.14);add(fx,S('odd')+1.1,pop(360),.14)
+lite(C('beds')+.2,.12,.42,(76,79,84,88));[add(fx,C('pres')+i*.1+.02,pop(380+i*45),.13) for i in range(15)];lite(C('neve',1)+.05,.14,.42,(79,84,88,91));[add(mus,C('neve'),strg(m_,C('trut')-C('neve')),.026) for m_ in(60,64,67,76)]
+play(C('trut'),C('poli')-.05,80,tense);knock(W('trut',10)+.02,1.5);knock(W('trut',10)+.25,.9);engine(C('trut',1)+.3,C('poli'),.07,44,70);hit(W('trut',-1),.7)
+play(C('poli'),C('ring')-.05,92,tense);hit(W('poli',-2),.5)
+ring(C('ring')+.02,C('one')-.15,.12);drone(C('ring')+.1,C('plan'),(33,39,46),.05,.35);add(fx,C('one')-.1,thud(),.5)
+heart(C('one'),C('plan'),.8,.45);box(C('one',1),C('gone')-.1,.48,.05);riser(E('gone')-1.4,E('gone'),.1);hit(E('gone')+.02,1.0);beep(E('gone')+.1,C('plan')-.05,.5,.05)
+play(C('plan'),TE-.1,104,drive);hit(E('plan')+.02,1.1);[add(mus,C('plan')+.1,strg(m_,TE-C('plan')-.3),.024) for m_ in(57,64,69,72)];yip(E('plan')+.3,.1)

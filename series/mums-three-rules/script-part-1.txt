@@ -1,0 +1,23 @@
+hook|N|Mum had three rules. And tonight, Ellie was going to break every single one.|0.35|1
+one|K|Never open the curtains.|0.25|1
+two|K|Never answer the phone.|0.25|1
+thr|K|And never, ever, ask about your dad.|0.6|1
+hide|N|They were hiding from him. That's what Mum always said.|0.3|1
+mons|K|He's a monster, sweetheart. I'm keeping you safe.|0.5|1
+seven|N|Five years. Six houses. No school. No friends. No visitors.|0.45|1
+mean|N|But Mum wasn't mean. She made pancakes. She sang them songs. She kissed them all goodnight.|0.4|1
+lock|N|And then, every night, she locked the bedroom door. From the outside.|0.9|1
+rose|N|Rose was fourteen. She'd stopped asking questions.|0.3|1
+ted|N|Teddy was seven. He had never said a single word.|0.5|1
+ball|N|Then one day, his ball rolled under the stairs. And Ellie found a box.|0.5|1
+cuts|N|Five pages, torn from the newspaper. One for every birthday she'd missed.|0.4|1
+dad|J|Happy birthday, Ellie. I'm still looking for you. Love, Dad.|0.6|1
+mond|N|Monsters don't say happy birthday.|0.5|1
+pic|N|And at the bottom of every page, there was a lighthouse.|0.5|1
+whis|M|Ellie, don't. If she finds out, she'll move us again.|0.3|1
+go|G|Then I have to find him tonight.|0.5|1
+win|N|The window was painted shut. It took her two hours, and a spoon.|0.4|1
+run|N|At midnight, she climbed out. And she ran.|0.4|1
+back|N|She only looked back once.|0.6|1
+lite|N|One by one, every light in the house came on.|0.6|1
+curt|N|And for the first time in five years, somebody opened the curtains.|4.0|1

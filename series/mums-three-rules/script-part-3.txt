@@ -1,0 +1,20 @@
+hook|N|The monster in Ellie's story made really good pancakes. And now, she was standing right behind her.|0.4|1
+home|K|Come on, darling. Home time. Your brother won't stop crying.|0.5|1
+no|G|Teddy doesn't cry. He doesn't make any sound at all.|0.6|1
+smil|N|Mum stopped smiling.|0.6|1
+bite|N|And that's when the fox bit her on the bum.|0.5|1
+run|N|Ellie ran. Down the steps. Across the rocks. Straight at the light.|0.5|1
+step|N|One hundred and ninety nine steps. And one door.|0.4|1
+knok|N|She took a breath. And she knocked.|1.0|1
+open|N|And the monster opened it.|0.9|1
+elli|J|Ellie?|0.7|1
+odd|N|He was wearing odd slippers. And he looked like he hadn't slept in five years.|0.5|1
+beds|N|Inside, there were three little beds. All made.|0.4|1
+pres|N|And fifteen birthday presents. Still wrapped.|0.5|1
+neve|J|I never stopped looking. Not for one single day.|0.6|1
+trut|N|The judge had said the children should live with him. So one night, Mum took them, and vanished.|0.5|1
+poli|N|Dad called the police. But they were an hour away.|0.4|1
+ring|N|And then, the phone rang. Rule number two.|0.7|1
+one|P|You've got one of mine. But I've still got two.|0.5|1
+gone|P|By the time anyone gets here, we'll be gone. And you will never find us again.|0.9|1
+plan|G|Dad. The window's still open. I know how to get back in.|4.0|1
