@@ -1,0 +1,13 @@
+hook|N|Harry Styles left the biggest band in the world, and wrote a song about a mother with five minutes left to live.|0.35|1
+ebay|N|He'd been so famous, he was once sick at the side of a road, and it became a shrine.|0.35|1
+away|N|So he got as far away as he could. Two months, in a studio on a mountain in Jamaica.|0.35|1
+mitch|N|He needed a guitarist, so they found Mitch. Mitch was working in a pizza place.|0.35|1
+piano|N|Then one day, Harry sat down at a piano, and recorded a seven-minute voice note on his phone.|0.4|1
+birth|N|It was about a mother giving birth. Something's gone wrong. The baby's fine. But she's not going to make it.|0.5|1
+five|N|She has five minutes to tell her child everything. And what she says is, go forth, and conquer.|0.6|1
+three|N|They recorded the whole song in three hours.|0.35|1
+long|N|It was nearly six minutes long. Everyone else's were three. He put it out first anyway.|0.35|1
+sky|N|And for the video, there was no green screen. They hung him from a helicopter.|0.35|1
+skye|N|Fifteen hundred feet above the Isle of Skye.|0.4|1
+one|N|It went to number one in Britain.|0.4|1
+end|N|Everybody wanted to know what he'd do without the band. Turns out, he'd fly.|1.2|1

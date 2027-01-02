@@ -1,0 +1,13 @@
+hook|N|This song took thirteen years to become a hit. And the title isn't in it anywhere.|0.35|1
+bus|N|Dev Hynes grew up near London. At school, kids used to spit on him on the bus.|0.45|1
+ny|N|So he left. He moved to New York, and toured so hard that he wrecked his own throat.|0.35|1
+surg|N|He needed surgery. And when he came back, he couldn't sing the way he used to.|0.4|1
+high|N|So he started again. New name, Blood Orange. And a new voice. High, and soft, and quiet.|0.4|1
+out|N|In 2011, he put out Champagne Coast. One big review gave the album five point nine out of ten.|0.35|1
+that|N|And that was that.|0.4|1
+other|N|He wrote songs for other people instead. Solange. Carly Rae Jepsen. Mariah Carey.|0.4|1
+tik|N|Then, in the summer of 2024, TikTok found it.|0.35|1
+lot|N|People used it to imagine telling their younger self, we made it. We won the lottery.|0.4|1
+plat|N|Thirteen years late, it was in the charts. And then it went platinum.|0.5|1
+same|N|Same song. Same voice. He never changed a thing.|0.5|1
+end|N|And that kid they spat on? He's in everybody's headphones now. Probably on the bus.|1.3|1

@@ -1,0 +1,12 @@
+hook|N|This song makes people cry about their mum. Everyone thought it was about his. It isn't.|0.4|1
+navy|N|Zach Bryan was in the Navy when he lost his mum. She was forty-nine.|0.4|1
+album|N|He named his first album after her.|0.45|1
+post|N|So when he posted a new song about a funeral, everybody thought they knew who it was for.|0.4|1
+kids|N|In the song, the kids all come home. They clean the house. They dry their eyes. And they remember the one person who isn't there.|0.5|1
+viral|N|It went viral before he'd even given it its real name. Fans just called it, Eulogy.|0.4|1
+truth|N|Then Zach told them the truth.|0.3|1
+quote|N|Every time I sing about someone dying, people assume it's about my mum. This definitely was not.|0.5|1
+whose|N|So whose funeral is it? Nobody's.|0.45|1
+fam|N|He just thinks that families are beautiful. Even on the worst day.|0.45|1
+six|N|It went to number six in America. A song about a funeral, in the middle of summer.|0.45|1
+end|N|He didn't write it about his mum. And maybe that's why everybody else can hear theirs.|1.3|1

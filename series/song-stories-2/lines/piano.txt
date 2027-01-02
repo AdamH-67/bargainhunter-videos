@@ -1,0 +1,15 @@
+hook|N|Billy Joel wrote Piano Man while he was hiding. And everybody in it is real.|0.35|1
+speed|N|In 1971, he made his first album. It came out at the wrong speed, and nobody bought it.|0.3|1
+sign|N|Worse, he'd signed a contract that took the rights to his own songs.|0.35|1
+ran|N|So he disappeared to Los Angeles, and got a job in a bar. Under a fake name. Bill Martin.|0.35|1
+six|N|For six months, nobody knew who he was. So he just played, and watched them.|0.35|1
+john|N|There was John, behind the bar.|0.2|1
+paul|N|Paul sold houses, and was always writing a novel.|0.25|1
+davy|N|And Davy was in the Navy. People say that's a cheap rhyme. Billy says, sorry, the guy's name was Davy.|0.35|1
+wait|N|And the waitress? That was his girlfriend. He married her.|0.4|1
+song|N|He thought, I've got to get a song out of this. So he put every one of them in it.|0.35|1
+hit|N|It was his first big hit. And he was embarrassed.|0.3|1
+bad|N|He said the tune's not very good, and the words are like limericks.|0.35|1
+kid|N|But songs are like your kids, he said. And my kid did pretty well.|0.5|1
+park|N|The bar's gone now. It's a car park.|0.45|1
+end|N|But every Saturday night, somewhere, a whole room full of strangers is still singing about John.|1.2|1
