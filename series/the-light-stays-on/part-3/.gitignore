@@ -1,0 +1,8 @@
+node_modules/
+*.wav
+vo.json
+tl.json
+seg/
+sh/
+*.png
+out.mp4

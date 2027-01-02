@@ -1,0 +1,22 @@
+hook|N|The only thing that could stop Mia's pain was the thing that nearly killed her.|0.35|1
+lean|N|And the shadow leaned in. And it whispered... just one.|0.6|1
+hold|M|Jack. You hold them. I can't.|0.6|1
+plan|N|So they made a plan with the doctors. A small dose, for a few days. And only Jack had the key.|0.45|1
+night|N|The nights were the hardest.|0.3|1
+more|M|Please. Just one more.|0.35|1
+stay|J|I can't. But I'm not going anywhere.|0.7|1
+count|N|Then one morning, he counted them. And one was missing.|0.5|1
+again|N|He counted again. Still missing.|0.6|1
+long|N|And just like that, the table started to grow.|0.6|1
+miss|J|Mia. There's one missing.|0.5|1
+swear|M|I didn't take it. I swear to you, I didn't.|0.6|1
+heard|N|He'd heard that before. A hundred times.|0.4|1
+pick|N|So he could believe the shadow. Or he could believe her.|1.1|1
+trust|J|Okay. I believe you.|0.9|1
+found|N|Three days later, he moved the bed. And there it was.|1.0|1
+year|N|One year later, she gets a new coin.|0.4|1
+tiny|N|The shadow never really left. It just got small enough to live with.|0.7|1
+every|N|And every night, the light stays on.|0.9|1
+knock|N|Then one night, at twelve minutes past three, somebody knocks.|0.8|1
+girl|G|Sorry. Is this the house... with the light on?|0.9|1
+come|M|Yes, it is. Come on in.|4.6|1
