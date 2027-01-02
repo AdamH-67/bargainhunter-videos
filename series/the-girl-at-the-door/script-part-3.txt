@@ -1,0 +1,22 @@
+hook|N|The last time Mia stood on this road, a car nearly killed her. Now she was standing in front of another one.|0.4|1
+ligh|N|The headlights were shaking. Or maybe that was Kate.|0.4|1
+move|K|Mia, please. Please just move.|0.4|1
+no|M|No.|0.8|1
+told|M|You sat with me, when I couldn't do it on my own. So now I'm sitting with you.|0.6|1
+keys|N|The engine stopped.|0.6|1
+supp|K|I'm supposed to be the one who helps people.|0.5|1
+coin|N|So Mia took out her coin. One year clean. And she put it in Kate's hand.|0.5|1
+lend|M|It's not a present. You're giving it back, when you've got your own.|0.6|1
+mum|G|Mum?|0.8|1
+hug|N|Wren didn't shout. She just held on.|0.6|1
+walk|N|That morning, they walked to the clinic. Four miles. All four of them.|0.4|1
+nine|N|Day nine was the worst. It always is.|0.4|1
+lett|N|But every night, a letter came through the door. And every letter said the same thing.|0.4|1
+on|N|The light's still on.|0.6|1
+ten|N|And then... day ten.|0.5|1
+year|N|One year later, Kate gave the coin back. Because now, she had her own.|0.5|1
+slee|N|And Wren? Wren sleeps all night now. She doesn't have to check any more.|0.6|1
+stre|N|And if you walk down that road tonight, you'll see something strange.|0.4|1
+ever|N|It isn't just one light any more. It's the whole street.|0.5|1
+leav|G|Mia? Do we leave it on tonight?|0.5|1
+alwa|M|Always.|4.6|1

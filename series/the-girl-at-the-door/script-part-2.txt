@@ -1,0 +1,21 @@
+hook|N|The nurse who saved Mia's life was called Kate. And nobody knew she was drowning.|0.4|1
+care|N|She looked after everyone. Twelve hours a day. Six days a week.|0.3|1
+hand|N|She held their hands. She rang their families. She remembered all their names.|0.4|1
+nobo|N|And then she went home, and nobody held hers.|0.5|1
+one|N|It started with one pill, just to get some sleep.|0.5|1
+knew|N|She knew exactly where it went from there. She'd seen it a hundred times.|0.4|1
+fine|K|I'm fine. I'm just tired.|0.5|1
+same|N|The same words Mia used to say.|0.5|1
+find|M|We have to find her.|0.4|1
+ever|N|They tried the hospital. They tried her house. They tried every road in between.|0.4|1
+mias|N|And the longer they looked, the bigger Mia's own shadow got.|0.4|1
+home|J|Mia. You don't have to do this.|0.3|1
+some|M|Somebody did it for me.|0.6|1
+four|N|At four in the morning, they gave up, and drove home.|0.4|1
+then|N|And that's when Mia saw it.|0.5|1
+park|N|A car. Parked across the road. With its lights off.|0.5|1
+whol|N|Kate had been there the whole time. Just looking at the light.|0.6|1
+wind|M|Kate? It's Mia. Open the door.|0.6|1
+cant|K|I can't let her see me like this.|0.6|1
+engi|N|And then, Kate started the engine.|0.4|1
+fron|N|So Mia did the only thing she could think of. She stepped in front of the car.|4.2|1

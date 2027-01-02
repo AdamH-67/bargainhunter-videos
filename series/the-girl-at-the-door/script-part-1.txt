@@ -1,0 +1,23 @@
+hook|N|At twelve minutes past three in the morning, a little girl knocked on their door. And she wasn't alone.|0.4|1
+shad|N|There was a shadow behind her. And Mia knew that shadow.|0.5|1
+name|M|What's your name, sweetheart?|0.3|1
+wren|G|Wren.|0.4|1
+how|J|And how did you know about our light, Wren?|0.3|1
+told|G|Everyone at the hospital knows about the light.|0.5|1
+toas|N|Mia made hot chocolate. Jack made toast. She ate six slices.|0.4|1
+hurt|M|Wren. Are you in trouble?|0.5|1
+mine|G|The shadow's not mine.|0.6|1
+mums|G|It's my mum's.|0.9|1
+quie|N|And the whole kitchen went quiet.|0.5|1
+nine|N|She was nine years old. And she knew things that no nine year old should know.|0.4|1
+cook|N|She knew how to cook dinner, standing on a chair.|0.3|1
+sick|N|She knew how to do her mum's voice, and ring in sick.|0.3|1
+brea|N|And every single night, she'd sit by her mum's bed, just to check she was still breathing.|0.6|1
+both|G|She's a good mum. She's just... not always there.|0.6|1
+toni|N|But tonight, her mum went out to work. And she never came home.|0.5|1
+wher|J|Where does your mum work?|0.5|1
+badg|N|Wren didn't say anything. She just put a badge on the table.|0.5|1
+pict|N|It was a hospital badge. With a photo on it.|0.5|1
+stop|N|And Mia's hands started to shake.|0.5|1
+what|J|Mia? What is it?|0.5|1
+save|M|Jack. That's the nurse who saved my life.|4.2|1
